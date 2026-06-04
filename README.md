@@ -37,10 +37,12 @@ to improve public services and academic systems.
 
 **Tech Stack:** `React` `JavaScript` `HTML` `CSS`
 
-### 2️⃣ Inquiry Management System
+---
+
+### 2️⃣ QR Management System
 🔗 https://qr.ndrsc.gov.lk/
 
-- Working on the **administration side of the Inquiry Management system**
+- Working on the **administration side of the QR system**
 - Managing system operations and backend administrative functions
 - Supporting digital service improvements
 
@@ -70,6 +72,9 @@ to improve public services and academic systems.
 ## 🚀 Featured Projects
 
 ### 🎓 University Examination Management System
+
+🌐 Live Demo: http://95.111.224.152/exam-system/index.php
+
 A web-based examination management system.
 
 **Features**
