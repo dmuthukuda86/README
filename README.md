@@ -39,10 +39,10 @@ to improve public services and academic systems.
 
 ---
 
-### 2️⃣ QR Management System
+### 2️⃣ Digital Inquiry Management System
 🔗 https://qr.ndrsc.gov.lk/
 
-- Working on the **administration side of the QR system**
+- Working on the **administration side of the Digital Inquiry Management**
 - Managing system operations and backend administrative functions
 - Supporting digital service improvements
 
